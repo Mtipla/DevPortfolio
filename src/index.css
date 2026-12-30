@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0b1412;
+  --color-surface: #13201b;
+  --color-line: #294237;
+  --color-primary: #34d399;
+  --color-foreground: #f1f5f3;
+  --color-muted: #a1b5aa;
+}
+
+:root[data-theme="light"] {
+  --color-background: #f6faf8;
+  --color-surface: #ffffff;
+  --color-line: #d6e4dc;
+  --color-primary: #059669;
+  --color-foreground: #13201b;
+  --color-muted: #60756a;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
