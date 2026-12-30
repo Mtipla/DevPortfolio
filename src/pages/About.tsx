@@ -10,7 +10,11 @@ export default function AboutPage() {
                     as="h1"
                     title="Sobre mí"
                     sizeTitle="text-4xl"
-                    description="Mi formación, conocimientos técnicos y objetivos profesionales."
+                    description="Estudiante de Ingeniería en Informática de Duoc UC, orientado al desarrollo de software, análisis de datos y gestión de
+                            proyectos. Cuento con conocimientos en SQL, Python, Power BI y Excel, además de experiencia laboral en desarrollo e
+                            integración de plataformas y participación transversal en proyectos tecnológicos.
+                            Destaco mi capacidad analítica, responsabilidad y adaptabilidad, busco una oportunidad profesional donde pueda
+                            aportar mis competencias técnicas, resolver problemas continuar creciendo profesionalmente."
                 />
 
                 <div className="border-t border-line pt-6">
@@ -30,8 +34,8 @@ export default function AboutPage() {
                         weight="font-medium"
                     />
                     <Card
-                        title="Ingeniería en Informática"
-                        description="Institución educativa · Período académico"
+                        title="Ingeniería en Informática - Duoc UC"
+                        description="Duoc UC, Santiago, Chile / 2023 - Presente"
                     />
                 </div>
 
