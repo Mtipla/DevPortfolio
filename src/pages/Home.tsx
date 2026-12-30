@@ -1,6 +1,7 @@
 
 import { ArrowUpRightIcon, DownloadIcon, } from '../components/icons/iconsHome';
 import { socialLinks, technologies } from '../data/portfolio';
+import { Link } from 'react-router-dom'
 
 
 
@@ -8,22 +9,32 @@ export default function HomePage() {
     return (
         <section>
             <div className="space-y-3">
-                <h2 className="text-2xl font-semibold text-primary">Hola, soy</h2>
-                <h1 className="text-6xl font-medium ">Diego Plaza</h1>
-                <h2 className="text-2xl font-semibold text-primary">Ingeniero Informático</h2>
-                <p className="text-xl py-1 text-muted">
-                    Desarrollo soluciones digitales combinando tecnología, programación y análisis de datos para
-                    resolver problemas reales.
+                <p className="text-2xl font-semibold text-primary">
+                    Hola, soy
+                </p>
+
+                <h1 className="text-4xl font-medium sm:text-5xl lg:text-6xl">
+                    Diego Plaza
+                </h1>
+
+                <p className="text-2xl font-semibold text-primary">
+                    Ingeniero Informático
+                </p>
+
+                <p className="py-1 text-xl text-muted">
+                    Desarrollo soluciones digitales combinando tecnología,
+                    programación y análisis de datos para resolver problemas reales.
                 </p>
             </div>
 
             <div className="mt-4 flex flex-wrap gap-3">
-                <button
+                <Link
+                    to="/projects"
                     className="inline-flex h-13 items-center gap-2 rounded-lg bg-primary px-3 font-semibold text-background hover:bg-primary/90"
-                    onClick={() => window.location.href = '/projects'}
                 >
-                    Ver proyectos <ArrowUpRightIcon className="h-7 w-7" />
-                </button>
+                    Ver proyectos
+                    <ArrowUpRightIcon className="size-7" />
+                </Link>
                 <a
                     href={`${import.meta.env.BASE_URL}CV%20Diego%20Plaza.pdf`}
                     download
@@ -42,7 +53,7 @@ export default function HomePage() {
                         aria-label={name}
                         target={href.startsWith("https:") ? "_blank" : undefined}
                         rel="noopener noreferrer"
-                        className="text-muted transition-colors hover:text-inherit"
+                        className="text-muted transition-colors hover:text-primary"
                     >
                         <Icon className="size-7" />
                     </a>

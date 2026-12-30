@@ -2,7 +2,7 @@ import { DownloadIcon, BriefcaseIcon, AcademicIcon, CodeIcon } from '../componen
 import Card from '../components/ui/Card'
 import SectionTitle from '../components/ui/SectionTitle'
 
-const skills = ['SQL', 'Python', 'Power BI', 'Excel', 'React', 'TypeScript', 'Tailwind CSS' , 'Git', 'Docker', 'Postman', 'Firebase', 'Supabase' , 'Java', 'JavaScript', 'NestJS', 'Next.js', 'Django']
+const skills = ['SQL', 'Python', 'Power BI', 'Excel', 'React', 'TypeScript', 'Tailwind CSS', 'Git', 'Docker', 'Postman', 'Firebase', 'Supabase', 'Java', 'JavaScript', 'NestJS', 'Next.js', 'Django']
 
 export default function ResumePage() {
   return (
@@ -22,7 +22,7 @@ export default function ResumePage() {
         <a
           href={`${import.meta.env.BASE_URL}CV%20Diego%20Plaza.pdf`}
           download
-          className="inline-flex h-12 w-fit items-center gap-2 rounded-lg bg-primary px-4 font-semibold text-background hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"
+          className="inline-flex h-12 w-fit items-center gap-2 rounded-lg bg-primary px-4 font-semibold text-background hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 "
         >
           <DownloadIcon className="size-5" />
           Descargar CV
@@ -65,8 +65,8 @@ export default function ResumePage() {
           Formación académica
         </h2>
         <Card
-          title="Ingeniería en Informática - Actualmente cursando"
-          description="Duoc UC ·  2023 – 2026"
+          title="Ingeniería en Informática"
+          description="Duoc UC · 2023 – Actualidad"
         />
       </div>
 

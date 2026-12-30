@@ -11,7 +11,7 @@ import { githubConfig } from '../data/githubConfig'
 
 export default function ProjectsPage() {
 
-    const { data, isPending, isError, error } = useQuery({
+    const { data, isPending, isError } = useQuery({
         queryKey: ['github-repositories', githubConfig.username],
         queryFn: () => getGitHub(githubConfig.username),
         staleTime: 1000 * 60 * 5,
@@ -70,19 +70,20 @@ export default function ProjectsPage() {
             />
 
 
-            {isPending ? (
+            {isPending && (
                 <p className="text-muted" role="status">
-                    Cargando proyectos...
+                    Consultando repositorios de GitHub...
                 </p>
-            ) : isError ? (
-                <p className="text-red-500" role="alert">
-                    {error.message}
+            )}
+
+            {isError && (
+                <p className="text-muted" role="alert">
+                    No se pudo actualizar la información de GitHub.
+                    Mostrando los proyectos disponibles.
                 </p>
-            ) : filteredProjects.length === 0 ? (
-                <p className="text-muted">
-                    No se encontraron proyectos.
-                </p>
-            ) : (
+            )}
+
+            {filteredProjects.length > 0 ? (
                 <div className="grid gap-3 sm:grid-cols-2">
                     {filteredProjects.map((project) => (
                         <ProjectCard
@@ -91,8 +92,11 @@ export default function ProjectsPage() {
                         />
                     ))}
                 </div>
-            )}
-
+            ) : !isPending ? (
+                <p className="text-muted">
+                    No se encontraron proyectos.
+                </p>
+            ) : null}
         </section>
     )
 }

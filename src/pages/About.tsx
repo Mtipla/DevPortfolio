@@ -3,6 +3,25 @@ import Card from "../components/ui/Card"
 
 
 export default function AboutPage() {
+
+    const courses = [
+        {
+            name: 'React y TypeScript - La Guía Completa Creando +10 Proyectos',
+            institution: 'Udemy',
+            status: 'Completado',
+        },
+        {
+            name: 'Claude Code 101',
+            institution: 'Claude Academy',
+            status: 'Completado',
+        },
+        {
+            name: 'Excel – Nivel Intermedio',
+            institution: 'Santander Open Academy',
+            status: 'Completado',
+        },]
+
+        
     return (
         <section>
             <div className=" space-y-8 ">
@@ -10,25 +29,20 @@ export default function AboutPage() {
                     as="h1"
                     title="Sobre mí"
                     sizeTitle="text-4xl"
-                    description="Estudiante de Ingeniería en Informática de Duoc UC, orientado al desarrollo de software, análisis de datos y gestión de
-                            proyectos. Cuento con conocimientos en SQL, Python, Power BI y Excel, además de experiencia laboral en desarrollo e
-                            integración de plataformas y participación transversal en proyectos tecnológicos.
-                            Destaco mi capacidad analítica, responsabilidad y adaptabilidad, busco una oportunidad profesional donde pueda
-                            aportar mis competencias técnicas, resolver problemas continuar creciendo profesionalmente."
+                    description="Estudiante de Ingeniería en Informática de Duoc UC, orientado al desarrollo de software, 
+                    el análisis de datos y la gestión de proyectos. Cuento con conocimientos en SQL, Python, Power BI y Excel,
+                    además de experiencia en desarrollo e integración de plataformas y participación en proyectos tecnológicos.
+                    Destaco por mi capacidad analítica, responsabilidad y adaptabilidad. Busco una oportunidad profesional 
+                    donde pueda aportar mis competencias técnicas, resolver problemas y continuar creciendo profesionalmente."
                 />
 
                 <div className="border-t border-line pt-6 space-y-3">
                     <SectionTitle
                         title="Perfil profesional"
-                        description=" Ingeniero(a) en Informática capacitado para realizar labores 
-                                    de levantamiento y análisis de requerimientos, desarrollo, adaptación y/o integración 
-                                    de sistemas computacionales, integración de tecnologías de información, desarrollo de 
-                                    soluciones tecnológicas, seguridad de sistemas computacionales, aseguramiento de la calidad 
-                                    del software, gestión de proyectos informáticos y gestión de la información, servicios de 
-                                    soporte, utilizando diversas técnicas, entornos de operación, lenguajes de programación y 
-                                    tecnologías.
-                                    
-                                    
+                        description=" Mi formación combina conocimientos en desarrollo de software, análisis de datos, 
+                        integración de sistemas y gestión de proyectos tecnológicos. 
+                        Me interesa aplicar estas competencias para resolver problemas reales, optimizar procesos y 
+                        desarrollar soluciones que aporten valor.
                                     "
                         sizeTitle="text-2xl"
                         weight="font-medium"
@@ -106,53 +120,32 @@ export default function AboutPage() {
                     />
 
                     <div className="my-3">
-                        <div className=" flex flex-col p-4 rounded-lg border border-line bg-surface space-y-2">
-                            <div className="flex ">
-                                <SectionTitle
-                                    title=" React y TypeScript - La Guía Completa Creando +10 Proyectos"
-                                    description="Udemy"
-                                    sizeTitle="text-xl"
-                                    weight="font-medium"
-                                    color="text-muted"
-                                />
-                                <span className="w-fit h-fit rounded-full bg-green-950 px-2 py-1 text-xs font-medium text-green-500 mt-0.5 mx-2">
-                                    Completado
-                                </span>
-                            </div>
+                        <div className="divide-y divide-line rounded-lg border border-line bg-surface p-4">
+                            {courses.map((course) => (
+                                <div
+                                    key={course.name}
+                                    className="flex flex-wrap items-start gap-2 py-3 first:pt-0 last:pb-0"
+                                >
+                                    <SectionTitle
+                                        as="h3"
+                                        title={course.name}
+                                        description={course.institution}
+                                        sizeTitle="text-xl"
+                                        weight="font-medium"
+                                        color="text-muted"
+                                    />
 
-                            <div className="flex border-t border-line pt-2">
-                                <div className="border-t border-line "></div>
-                                <SectionTitle
-                                    title=" Claude Code 101 "
-                                    description="Claude Academy"
-                                    sizeTitle="text-xl"
-                                    weight="font-medium"
-                                    color="text-muted"
-                                />
-                                <span className="w-fit h-fit rounded-full bg-green-950 px-2 py-1 text-xs font-medium text-green-500 mt-0.5 mx-2">
-                                    Completado
-                                </span>
-                            </div>
-
-
-                            <div className="flex border-t border-line pt-2">
-                                <div className="border-t border-line "></div>
-                                <SectionTitle
-                                    title=" Excel – Nivel Intermedio "
-                                    description=" Santander Open Academy"
-                                    sizeTitle="text-xl"
-                                    weight="font-medium"
-                                    color="text-muted"
-                                />
-                                <span className="w-fit h-fit rounded-full bg-green-950 px-2 py-1 text-xs font-medium text-green-500 mt-0.5 mx-2">
-                                    Completado
-                                </span>
-                            </div>
-
+                                    <span className="w-fit rounded-full bg-primary/10 px-2 py-1 text-xs font-medium text-foreground">
+                                        {course.status}
+                                    </span>
+                                </div>
+                            ))}
                         </div>
+
                     </div>
                 </div>
             </div>
-        </section>
+ 
+        </section >
     )
 }
