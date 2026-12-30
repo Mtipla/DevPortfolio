@@ -23,7 +23,7 @@ export default function Header() {
 
                     <nav
                         aria-label="Navegación principal"
-                        className="order-last flex w-full flex-wrap items-center justify-between gap-x-2 text-sm sm:order-none sm:ml-auto sm:w-auto sm:gap-3 sm:text-base"
+                        className="order-last flex w-full flex-wrap items-center justify-between gap-x-2 text-sm sm:order-0 sm:ml-auto sm:w-auto sm:gap-3 sm:text-base"
                     >
                         {navigation.map((item) => (
                             <NavLink
