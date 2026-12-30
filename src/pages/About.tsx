@@ -17,26 +17,46 @@ export default function AboutPage() {
                             aportar mis competencias técnicas, resolver problemas continuar creciendo profesionalmente."
                 />
 
-                <div className="border-t border-line pt-6">
+                <div className="border-t border-line pt-6 space-y-3">
                     <SectionTitle
                         title="Perfil profesional"
-                        description="Ingeniero Informático con interés en el desarrollo de software, las tecnologías web y el análisis de datos."
+                        description=" Ingeniero(a) en Informática capacitado para realizar labores 
+                                    de levantamiento y análisis de requerimientos, desarrollo, adaptación y/o integración 
+                                    de sistemas computacionales, integración de tecnologías de información, desarrollo de 
+                                    soluciones tecnológicas, seguridad de sistemas computacionales, aseguramiento de la calidad 
+                                    del software, gestión de proyectos informáticos y gestión de la información, servicios de 
+                                    soporte, utilizando diversas técnicas, entornos de operación, lenguajes de programación y 
+                                    tecnologías.
+                                    
+                                    
+                                    "
                         sizeTitle="text-2xl"
                         weight="font-medium"
                         color="text-muted"
                     />
-                </div>
 
-                <div className=" space-y-3 border-t border-line pt-6">
-                    <SectionTitle
-                        title="Formación académica"
-                        sizeTitle="text-2xl"
-                        weight="font-medium"
-                    />
-                    <Card
-                        title="Ingeniería en Informática - Duoc UC"
-                        description="Duoc UC, Santiago, Chile / 2023 - Presente"
-                    />
+                    <div className="grid gap-3 md:grid-cols-2">
+                        <Card
+                            title="Desarrollo de software"
+                            description="Diseño e integro sistemas que se adaptan a las necesidades del negocio. Escribo código fácil de mantener, realizo pruebas y corrijo vulnerabilidades."
+                            textColor="text-primary"
+                        />
+                        <Card
+                            title="Gestión y análisis de datos"
+                            description="Diseño modelos de datos que pueden crecer con el proyecto. Uso SQL y Python para consultar y transformar datos, y aplico estadística descriptiva para identificar tendencias."
+                            textColor="text-primary"
+                        />
+                        <Card
+                            title="Proyectos y automatización"
+                            description="Analizo cómo trabaja un equipo para detectar tareas repetitivas. Comparo alternativas de automatización y participo en la planificación e implementación de la solución."
+                            textColor="text-primary"
+                        />
+                        <Card
+                            title="Comunicación y resolución de problemas"
+                            description="Divido problemas complejos en pasos concretos y explico las opciones en lenguaje claro. Puedo comunicarme en inglés a nivel intermedio en contextos laborales y técnicos."
+                            textColor="text-primary"
+                        />
+                    </div>
                 </div>
 
 
@@ -48,17 +68,34 @@ export default function AboutPage() {
                     />
                     <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
                         <Card
-                            title="Análisis de datos"
-                            description="Python - SQL - Power BI - Excel"
+                            title="Análisis de datos y BI"
+                            description="Power BI, Excel y Python."
                             textColor="text-primary"
                         />
 
                         <Card
-                            title="Frontend"
-                            description="React - TypeScript - Tailwind CSS"
+                            title="Bases de datos"
+                            description="SQL, PostgreSQL, Oracle SQL y modelamiento de datos."
+                            textColor="text-primary"
+                        />
+
+                        <Card
+                            title="Especialidades y gestión"
+                            description="Ingeniería de Software, Calidad de Software, Integración de Plataformas, BPM y Scrum."
+                            textColor="text-primary"
+                        />
+
+                        <Card
+                            title="Desarrollo e integración"
+                            description="Java, JavaScript, TypeScript, HTML, CSS, Node.js, NestJS, Django, React y APIs REST."
                             textColor="text-primary"
                         />
                     </div>
+                    <Card
+                        title="Herramientas y plataformas"
+                        description="Git, GitHub, Docker, Postman, Firebase, Supabase y ClickUp."
+                        textColor="text-primary"
+                    />
                 </div>
 
                 <div className="border-t border-line pt-6 space-y-3">
@@ -78,8 +115,8 @@ export default function AboutPage() {
                                     weight="font-medium"
                                     color="text-muted"
                                 />
-                                <span className="w-fit h-fit rounded-full bg-amber-950 px-2 py-1 text-xs font-medium text-amber-500 mt-0.5 mx-2">
-                                    En curso
+                                <span className="w-fit h-fit rounded-full bg-green-950 px-2 py-1 text-xs font-medium text-green-500 mt-0.5 mx-2">
+                                    Completado
                                 </span>
                             </div>
 
@@ -96,6 +133,22 @@ export default function AboutPage() {
                                     Completado
                                 </span>
                             </div>
+
+
+                            <div className="flex border-t border-line pt-2">
+                                <div className="border-t border-line "></div>
+                                <SectionTitle
+                                    title=" Excel – Nivel Intermedio "
+                                    description=" Santander Open Academy"
+                                    sizeTitle="text-xl"
+                                    weight="font-medium"
+                                    color="text-muted"
+                                />
+                                <span className="w-fit h-fit rounded-full bg-green-950 px-2 py-1 text-xs font-medium text-green-500 mt-0.5 mx-2">
+                                    Completado
+                                </span>
+                            </div>
+
                         </div>
                     </div>
                 </div>

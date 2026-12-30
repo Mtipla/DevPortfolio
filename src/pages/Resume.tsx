@@ -2,7 +2,7 @@ import { DownloadIcon, BriefcaseIcon, AcademicIcon, CodeIcon } from '../componen
 import Card from '../components/ui/Card'
 import SectionTitle from '../components/ui/SectionTitle'
 
-const skills = ['SQL', 'Python', 'Power BI', 'Excel', 'React', 'TypeScript', 'Tailwind CSS']
+const skills = ['SQL', 'Python', 'Power BI', 'Excel', 'React', 'TypeScript', 'Tailwind CSS' , 'Git', 'Docker', 'Postman', 'Firebase', 'Supabase' , 'Java', 'JavaScript', 'NestJS', 'Next.js', 'Django']
 
 export default function ResumePage() {
   return (
@@ -22,7 +22,7 @@ export default function ResumePage() {
         <a
           href={`${import.meta.env.BASE_URL}CV%20Diego%20Plaza.pdf`}
           download
-          className="inline-flex h-12 w-fit items-center gap-2 rounded-lg bg-primary px-4 font-semibold text-background"
+          className="inline-flex h-12 w-fit items-center gap-2 rounded-lg bg-primary px-4 font-semibold text-background hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"
         >
           <DownloadIcon className="size-5" />
           Descargar CV
@@ -37,14 +37,25 @@ export default function ResumePage() {
         </h2>
 
         <article className="rounded-xl border border-line bg-surface p-3 sm:p-4">
-          <div className="flex items-start justify-between gap-4">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
             <h3 className="text-xl font-semibold text-foreground">Práctica laboral</h3>
-            <span className="shrink-0 text-sm text-foreground">Período</span>
+            <span className="shrink-0 text-sm text-muted">Agosto 2026 – Octubre 2026</span>
           </div>
-          <p className="mt-3 font-medium text-primary">Hexxon</p>
-          <p className="mt-2 text-base text-muted">
-            Responsabilidades, funciones y principales logros durante la práctica.
-          </p>
+          <p className="mt-2 text-2xl font-medium text-primary">Hexxon</p>
+          <ul className="mt-4 list-disc space-y-3 pl-5 leading-relaxed text-muted marker:text-primary">
+            <li>
+              <strong className="font-semibold text-foreground">Integración de plataformas.</strong>{' '}
+              Participé en el desarrollo y mantenimiento de integraciones entre plataformas de negocio con NestJS, TypeScript y PostgreSQL.
+            </li>
+            <li>
+              <strong className="font-semibold text-foreground">Resolución de incidencias.</strong>{' '}
+              Reproduje, analicé y corregí errores en los flujos de integración. Documenté sus causas y soluciones.
+            </li>
+            <li>
+              <strong className="font-semibold text-foreground">Pruebas de API.</strong>{' '}
+              Usé Postman para validar los servicios y las respuestas de plataformas externas.
+            </li>
+          </ul>
         </article>
       </div>
 
@@ -54,8 +65,8 @@ export default function ResumePage() {
           Formación académica
         </h2>
         <Card
-          title="Ingeniería en Informática"
-          description="Institución educativa · Período académico"
+          title="Ingeniería en Informática - Actualmente cursando"
+          description="Duoc UC ·  2023 – 2026"
         />
       </div>
 
