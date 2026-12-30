@@ -16,39 +16,40 @@ export default function Header() {
 
 
     return (
-        <header className="mx-auto max-w-6xl px-6 py-8">
-            <div className="mx-auto container px-6 py-7 border-b border-line">
-                <div className="flex justify-between items-center">
+        <header className="mx-auto max-w-6xl px-6 py-5 sm:py-8">
+            <div className="mx-auto container border-b border-line pb-2 sm:px-6 sm:py-7">
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
                     <CodeIcon className="size-8 text-primary" />
 
-                    <div className="flex items-center gap-3 ">
-                        <nav className="  hidden items-center gap-3 sm:flex">
-                            {navigation.map((item) => (
-                                <NavLink
-                                    key={item.path}
-                                    to={item.path}
-                                    className={({ isActive }) =>
-                                        isActive
-                                            ? 'font-semibold text-primary'
-                                            : 'text-muted'
-                                    }>
-                                    {item.name}
-                                </NavLink>
-                            ))}
-                            <button
-                                type="button"
-                                onClick={toggleTheme}
-                                className="cursor-pointer text-muted transition-colors hover:text-primary"
-                                aria-label={isDark ? 'Activar modo claro' : 'Activar modo oscuro'}
+                    <nav
+                        aria-label="Navegación principal"
+                        className="order-last flex w-full flex-wrap items-center justify-between gap-x-2 text-sm sm:order-none sm:ml-auto sm:w-auto sm:gap-3 sm:text-base"
+                    >
+                        {navigation.map((item) => (
+                            <NavLink
+                                key={item.path}
+                                to={item.path}
+                                className={({ isActive }) =>
+                                    `inline-flex min-h-11 items-center hover:text-primary sm:min-h-0 ${isActive ? 'font-semibold text-primary' : 'text-muted'}`
+                                }
                             >
-                                {isDark ? (
-                                    <SunIcon className="size-6" />
-                                ) : (
-                                    <MoonIcon className="size-6" />
-                                )}
-                            </button>
-                        </nav>
-                    </div>
+                                {item.name}
+                            </NavLink>
+                        ))}
+                    </nav>
+
+                    <button
+                        type="button"
+                        onClick={toggleTheme}
+                        className="flex size-11 cursor-pointer items-center justify-center text-muted transition-colors hover:text-primary sm:size-6"
+                        aria-label={isDark ? 'Activar modo claro' : 'Activar modo oscuro'}
+                    >
+                        {isDark ? (
+                            <SunIcon className="size-6" />
+                        ) : (
+                            <MoonIcon className="size-6" />
+                        )}
+                    </button>
                 </div>
             </div>
         </header >
