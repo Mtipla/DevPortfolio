@@ -2,6 +2,10 @@
 
 DevPortfolio es el portafolio personal de Diego Plaza. Reúne su experiencia laboral, formación y proyectos de desarrollo de software y análisis de datos. Quienes visitan el sitio pueden explorar proyectos por tecnología, consultar el código en GitHub y descargar el currículum en PDF.
 
+Puedes acceder a la versión publicada de DevPortfolio en:
+
+[Visitar portafolio](https://dev-portfolio-lovat-mu.vercel.app/)
+
 ## Características y funcionalidades
 
 | Página | Funcionalidades |
