@@ -7,7 +7,6 @@ export type Project = {
     description: string
     technologies: string[]
     label: string
-    featured: boolean
     repositoryUrl?: string
     stars?: number
     forks?: number

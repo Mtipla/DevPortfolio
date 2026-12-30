@@ -10,7 +10,7 @@ export function mapGitHubProject(
     description: repository.description ?? 'Sin descripción disponible.',
     technologies: repository.language ? [repository.language] : [],
     label: 'Repositorio de GitHub',
-    featured: false,
+
     repositoryUrl: repository.html_url,
     stars: repository.stargazers_count,
     forks: repository.forks_count,

@@ -9,14 +9,15 @@ export const projects: Project[] = [
     description: 'Aplicación de notificación rápida a contactos de emergencia y envío de ubicación.',
     technologies: ['React', 'TypeScript', 'Firebase'],
     label: 'Proyecto de título',
-    featured: true,
+
   },
   {
     id: 2,
     name: 'DevPortfolio',
+    repositoryName: 'DevPortfolio',
     description: 'Portafolio profesional desarrollado como proyecto personal de aprendizaje.',
     technologies: ['React', 'TypeScript', 'Tailwind CSS'],
     label: 'Proyecto personal · En desarrollo',
-    featured: false,
+
   },
 ]

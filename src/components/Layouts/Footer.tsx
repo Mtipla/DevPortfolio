@@ -17,12 +17,18 @@ export default function Footer() {
                         </span>
                     </div>
 
-                    <nav className="hidden items-center gap-3 sm:flex">
-                        {socialLinks.map(({ name, icon: Icon }) => (
-                            <Icon
+                    <nav aria-label="Contacto" className="hidden items-center gap-3 sm:flex">
+                        {socialLinks.map(({ name, icon: Icon, href }) => (
+                            <a
                                 key={name}
-                                className="size-7 text-muted"
-                            />
+                                href={href}
+                                aria-label={name}
+                                target={href.startsWith("https:") ? "_blank" : undefined}
+                                rel="noopener noreferrer"
+                                className="text-muted transition-colors hover:text-inherit"
+                            >
+                                <Icon className="size-7" />
+                            </a>
                         ))}
                     </nav>
 

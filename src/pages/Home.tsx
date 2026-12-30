@@ -1,5 +1,5 @@
 
-import { ArrowUpRightIcon, DownloadIcon,  } from '../components/icons/iconsHome';
+import { ArrowUpRightIcon, DownloadIcon, } from '../components/icons/iconsHome';
 import { socialLinks, technologies } from '../data/portfolio';
 
 
@@ -18,7 +18,8 @@ export default function HomePage() {
             </div>
 
             <div className="mt-4 flex flex-wrap gap-3">
-                <span className="inline-flex h-13 items-center gap-2 rounded-lg bg-primary px-3 font-semibold text-background">
+                <span className="inline-flex h-13 items-center gap-2 rounded-lg bg-primary px-3 font-semibold text-background"
+                    onClick={() => window.location.href = '/projects'} >
                     Ver proyectos <ArrowUpRightIcon className="h-7 w-7" />
                 </span>
                 <a
@@ -27,7 +28,7 @@ export default function HomePage() {
                     className="inline-flex h-13 items-center gap-2 rounded-lg border border-line px-3"
                 >
                     Descargar CV
-                    <DownloadIcon  className="h-7 w-7" />
+                    <DownloadIcon className="h-7 w-7" />
                 </a>
             </div>
 
@@ -38,7 +39,7 @@ export default function HomePage() {
             </div>
 
             <div className="mt-12 border-t border-line  pt-6">
-                <h3 className="mb-5 text-2xl font-semibold text-foreground">Stack tecnológico</h3>
+                <h3 className="mb-5 text-2xl font-semibold text-foreground">Stack tecnológico implementado</h3>
                 <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                     {technologies.map(({ name, icon: Icon }) => (
                         <div key={name} className="flex h-19 flex-col items-center justify-center gap-2 rounded-lg border border-line bg-surface">

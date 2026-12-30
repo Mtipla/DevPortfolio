@@ -19,7 +19,7 @@ export const technologies = [
 ]
 
 export const socialLinks = [
-  { name: 'Github', icon: GithubIcon },
-  { name: 'Linkedin', icon: LinkedinIcon },
-  { name: 'Mail', icon: MailIcon },
+  { name: 'GitHub', icon: GithubIcon, href: 'https://github.com/Mtipla' },
+  { name: 'LinkedIn', icon: LinkedinIcon, href: 'https://www.linkedin.com/in/diego-matias-plaza/' },
+  { name: 'Correo electrónico', icon: MailIcon, href: 'mailto:plazadiego591@gmail.com' },
 ]

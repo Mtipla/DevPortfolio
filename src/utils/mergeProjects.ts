@@ -19,7 +19,6 @@ export function mergeProjects(
       description: localProject.description,
       technologies: localProject.technologies,
       label: localProject.label,
-      featured: localProject.featured,
     }
   })
 

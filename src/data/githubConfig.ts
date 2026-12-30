@@ -5,5 +5,6 @@ export const githubConfig = {
     'EMERGEN',
     'Freexmovs',
     'TeLlevoAPP',
+    'DevPortfolio',
   ],
 }
